@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "precedes",
+      "type": "precedes"
+    }
+  },
+  "id": "bf9f6626-9000-4f95-a6b1-50bef6aa59cf",
+  "source": "1802b54d-eb5c-4bb5-b435-d90a8c7a9818",
+  "target": "ca3686e9-7b0f-4dc4-92b8-d5f2a00d8863",
+  "type": "standard"
+}

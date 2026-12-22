@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The stylist picks another day if needed.",
+      "label": "Choose a day"
+    },
+    "meta": {}
+  },
+  "id": "ca3686e9-7b0f-4dc4-92b8-d5f2a00d8863",
+  "parentId": "321ce9e7-7532-4db7-b705-d09d249cf0e2",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "process"
+}

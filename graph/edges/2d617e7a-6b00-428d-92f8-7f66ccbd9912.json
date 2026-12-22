@@ -1,0 +1,14 @@
+{
+  "data": {
+    "data": {
+      "label": "foreign_keys_to",
+      "type": "foreign_keys_to"
+    }
+  },
+  "id": "2d617e7a-6b00-428d-92f8-7f66ccbd9912",
+  "source": "31efd88a-232b-498a-85e3-6a22bed372f0",
+  "sourceHandle": "source_service_id",
+  "target": "4d42a592-f4e6-461c-a116-2951b159ce08",
+  "targetHandle": "target_id",
+  "type": "standard"
+}

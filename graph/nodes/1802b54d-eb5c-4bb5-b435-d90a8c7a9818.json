@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The schedule opens on tomorrow.",
+      "label": "Open the schedule"
+    },
+    "meta": {}
+  },
+  "id": "1802b54d-eb5c-4bb5-b435-d90a8c7a9818",
+  "parentId": "321ce9e7-7532-4db7-b705-d09d249cf0e2",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "start"
+}

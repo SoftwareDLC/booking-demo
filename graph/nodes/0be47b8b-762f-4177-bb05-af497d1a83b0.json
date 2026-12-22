@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "A day's active bookings in order.",
+      "function": {
+        "name": "listDay",
+        "signatures": []
+      },
+      "label": "listDay"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "2e9c3585-ff0b-5244-ad3b-23ba3f34ac6d",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "listDay",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:0b24a7d10a07c36549a4ba78760712b2fe3e05174ee5201bb3960e8bda071c85",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "2e9c3585-ff0b-5244-ad3b-23ba3f34ac6d",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/bookings.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "0be47b8b-762f-4177-bb05-af497d1a83b0",
+  "parentId": "32a766c8-07a2-4bbe-973b-b1dae84e6fbb",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

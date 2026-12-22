@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "interacts",
+      "type": "interacts"
+    }
+  },
+  "id": "7b59ca36-15ac-49d2-9c88-fb82928258f0",
+  "source": "f866769e-6163-4695-8a39-ebc0282591b4",
+  "target": "fcd3bb91-f694-44af-89b2-93137e5dfe0e",
+  "type": "standard"
+}

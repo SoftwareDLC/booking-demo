@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The customer opens the site.",
+      "label": "Open the booking page"
+    },
+    "meta": {}
+  },
+  "id": "dcc72db2-3630-4262-855c-ff2cedaa825f",
+  "parentId": "2078ae76-433e-4587-bccc-52b056b3e888",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "start"
+}

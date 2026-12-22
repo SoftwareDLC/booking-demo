@@ -1,0 +1,160 @@
+{
+  "data": {
+    "data": {
+      "description": "One appointment. An exclusion constraint stops two active bookings from overlapping.",
+      "label": "bookings",
+      "table": {
+        "definition": {
+          "create_definitions": [
+            {
+              "column": {
+                "column": "id",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "uuid"
+              },
+              "id": "bookings_id",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "service_id",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "bookings_service_id",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "customer_name",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "bookings_customer_name",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "day",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "date"
+              },
+              "id": "bookings_day",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "start_minute",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "int"
+              },
+              "id": "bookings_start_minute",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "minutes",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "int"
+              },
+              "id": "bookings_minutes",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "status",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "bookings_status",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "created_at",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "timestamptz"
+              },
+              "id": "bookings_created_at",
+              "resource": "column"
+            }
+          ],
+          "keyword": "table",
+          "table": [
+            {
+              "db": "",
+              "table": "bookings"
+            }
+          ],
+          "type": "create"
+        }
+      }
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "57c7c52b-048e-58fe-8baf-dcfa449952f3",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "claim_object_hash": "sha256:40ed08ae41e151e5daf180737d23b96279ae7541fb7d9525279b83ea9d6b87c7",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "57c7c52b-048e-58fe-8baf-dcfa449952f3",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/migrations/001_booking.sql",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "31efd88a-232b-498a-85e3-6a22bed372f0",
+  "parentId": "49b8d60b-9fa4-42c7-8df2-a0bc9a96230d",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "table"
+}

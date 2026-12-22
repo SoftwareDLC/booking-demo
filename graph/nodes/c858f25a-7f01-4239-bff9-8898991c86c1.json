@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The booking is marked cancelled and its time becomes free.",
+      "label": "Cancel the booking"
+    },
+    "meta": {}
+  },
+  "id": "c858f25a-7f01-4239-bff9-8898991c86c1",
+  "parentId": "7b8fac33-19f8-4dd0-ae1f-5e1f2e48f70c",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "process"
+}

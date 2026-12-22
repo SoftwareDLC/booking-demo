@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The free times for that service and day are shown.",
+      "label": "Choose a service and a day"
+    },
+    "meta": {}
+  },
+  "id": "bcef28b7-4e5f-42af-aa4d-c1771681f34b",
+  "parentId": "2078ae76-433e-4587-bccc-52b056b3e888",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "process"
+}

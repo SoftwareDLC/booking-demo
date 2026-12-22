@@ -1,0 +1,19 @@
+{
+  "data": {
+    "data": {
+      "decision": {
+        "question": "Is the time still free?"
+      },
+      "description": "The database decides, so a time shown as free can still be refused if someone else took it first.",
+      "label": "Is the time still free?"
+    },
+    "meta": {}
+  },
+  "id": "07762e69-d6b4-43d2-be69-4c7225390d8c",
+  "parentId": "2078ae76-433e-4587-bccc-52b056b3e888",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "decision"
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "data": {
+      "acceptance_criteria": [
+        {
+          "id": "book_ac_1",
+          "statement": "Only times when the whole service fits between opening, other bookings and closing are offered",
+          "verification": "unit_test"
+        },
+        {
+          "id": "book_ac_2",
+          "statement": "Two people can never hold the same time: when both ask for it at once, one is booked and the other is told it was just taken and sees the times again",
+          "verification": "unit_test"
+        },
+        {
+          "id": "book_ac_3",
+          "statement": "A booking needs a service, a day that has not passed, one of the offered times and a name of up to 80 characters; anything else is refused with a reason",
+          "verification": "unit_test"
+        },
+        {
+          "id": "book_ac_4",
+          "statement": "After booking, the customer sees the service, the day and the time",
+          "verification": "manual"
+        }
+      ],
+      "description": "As a customer, I want to pick a service and a free time, so that I have an appointment without calling the salon.",
+      "label": "Book an appointment",
+      "story": {
+        "narrative": "As a customer, I want to pick a service and a free time, so that I have an appointment without calling the salon.",
+        "priority": "high"
+      }
+    },
+    "meta": {}
+  },
+  "id": "2078ae76-433e-4587-bccc-52b056b3e888",
+  "parentId": "f09edc05-d812-44b3-a09a-f5b991306971",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "story"
+}

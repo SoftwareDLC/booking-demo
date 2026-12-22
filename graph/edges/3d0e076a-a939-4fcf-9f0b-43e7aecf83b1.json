@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "uses",
+      "type": "uses"
+    }
+  },
+  "id": "3d0e076a-a939-4fcf-9f0b-43e7aecf83b1",
+  "source": "90369229-38d3-4669-b461-62ddcf65897e",
+  "target": "4f913a49-9c1e-4362-98f6-a67cf0275371",
+  "type": "standard"
+}

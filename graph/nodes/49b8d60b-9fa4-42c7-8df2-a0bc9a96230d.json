@@ -1,0 +1,88 @@
+{
+  "data": {
+    "data": {
+      "database": {
+        "type": "postgresql"
+      },
+      "description": "Postgres: Neon when DATABASE_URL is set, otherwise embedded in the app's folder.",
+      "label": "Booking database"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "e0019c78-ddf2-54bf-94d7-06730d88456a",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "connect",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:67d70005bfcf541c364f3e842ff33d08b73b3193cb12c01a69acfefd618f5b75",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "e0019c78-ddf2-54bf-94d7-06730d88456a",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/client.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          },
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "migrate",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:67d70005bfcf541c364f3e842ff33d08b73b3193cb12c01a69acfefd618f5b75",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "b31e82d5-94fc-50e0-bad1-ccd76271849b",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/migrate.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "49b8d60b-9fa4-42c7-8df2-a0bc9a96230d",
+  "parentId": "62373677-b92b-49ef-bcbd-c9668eb1d0a9",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "database"
+}

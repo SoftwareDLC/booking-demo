@@ -1,0 +1,20 @@
+{
+  "data": {
+    "data": {
+      "description": "The page says the booking is cancelled.",
+      "end": {
+        "outcome": "The time is free again",
+        "success": true
+      },
+      "label": "Cancelled"
+    },
+    "meta": {}
+  },
+  "id": "55b19500-3953-4ab1-a4a7-6ffed06ea243",
+  "parentId": "7b8fac33-19f8-4dd0-ae1f-5e1f2e48f70c",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "end"
+}

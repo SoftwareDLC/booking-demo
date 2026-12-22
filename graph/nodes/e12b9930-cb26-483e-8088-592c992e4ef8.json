@@ -1,0 +1,18 @@
+{
+  "data": {
+    "data": {
+      "actor": {
+        "actor_kind": "person"
+      },
+      "description": "The one person who does the appointments and works from the day's schedule.",
+      "label": "Stylist"
+    },
+    "meta": {}
+  },
+  "id": "e12b9930-cb26-483e-8088-592c992e4ef8",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "actor"
+}

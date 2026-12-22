@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "Yes",
+      "type": "branches_to"
+    }
+  },
+  "id": "62ed5e64-64e7-40b4-a119-6dfaf5948bfd",
+  "source": "07762e69-d6b4-43d2-be69-4c7225390d8c",
+  "target": "dfd9d50f-e040-4461-a659-46872c04a634",
+  "type": "standard"
+}

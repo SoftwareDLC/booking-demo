@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "implements",
+      "type": "implements"
+    }
+  },
+  "id": "7ac8c029-884b-4e78-a967-f0742eb13f83",
+  "source": "7b8fac33-19f8-4dd0-ae1f-5e1f2e48f70c",
+  "target": "34d34a79-7872-4ff2-810e-364ebdd0be37",
+  "type": "standard"
+}

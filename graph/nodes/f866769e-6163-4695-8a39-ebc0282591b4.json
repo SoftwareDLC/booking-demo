@@ -1,0 +1,18 @@
+{
+  "data": {
+    "data": {
+      "actor": {
+        "actor_kind": "person"
+      },
+      "description": "Someone who wants an appointment at the salon.",
+      "label": "Customer"
+    },
+    "meta": {}
+  },
+  "id": "f866769e-6163-4695-8a39-ebc0282591b4",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "actor"
+}

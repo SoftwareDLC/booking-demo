@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Reads a day's active bookings and returns the times a service fits.",
+      "function": {
+        "name": "findSlots",
+        "signatures": []
+      },
+      "label": "findSlots"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "44621dea-a3ef-5d42-8b69-487d2b92c8ec",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "findSlots",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:33247208645962a91e6da56f424485fe0294e8ce4a2462a07e68eb8947c610f2",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "44621dea-a3ef-5d42-8b69-487d2b92c8ec",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/bookings.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "dab9b389-bf9a-47ce-bfc0-6e7b7379a3d4",
+  "parentId": "32a766c8-07a2-4bbe-973b-b1dae84e6fbb",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

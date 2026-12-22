@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Every service, cheapest first.",
+      "function": {
+        "name": "listServices",
+        "signatures": []
+      },
+      "label": "listServices"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "0cd7b112-b823-58a1-a665-3f5701d9b5a1",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "listServices",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:8b05c8ea651102ed184cbb2884567a5850af55e5a53eec26c63d6ff47a2d43f2",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "0cd7b112-b823-58a1-a665-3f5701d9b5a1",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/bookings.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "3001241d-fac9-4844-8849-c055e277164e",
+  "parentId": "32a766c8-07a2-4bbe-973b-b1dae84e6fbb",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

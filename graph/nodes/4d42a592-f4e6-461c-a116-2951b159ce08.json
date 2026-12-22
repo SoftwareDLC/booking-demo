@@ -1,0 +1,112 @@
+{
+  "data": {
+    "data": {
+      "description": "What the salon offers, with how long it takes and its price.",
+      "label": "services",
+      "table": {
+        "definition": {
+          "create_definitions": [
+            {
+              "column": {
+                "column": "id",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "services_id",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "name",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "services_name",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "minutes",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "int"
+              },
+              "id": "services_minutes",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "price_cents",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "int"
+              },
+              "id": "services_price_cents",
+              "resource": "column"
+            }
+          ],
+          "keyword": "table",
+          "table": [
+            {
+              "db": "",
+              "table": "services"
+            }
+          ],
+          "type": "create"
+        }
+      }
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "4e220faf-8243-5a12-a91f-23c366d7da21",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "claim_object_hash": "sha256:3a3574354c308b67b7bbf367b807195a506f64068dc2a9ba90965a20ba5fb8e6",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "4e220faf-8243-5a12-a91f-23c366d7da21",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/migrations/001_booking.sql",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "4d42a592-f4e6-461c-a116-2951b159ce08",
+  "parentId": "49b8d60b-9fa4-42c7-8df2-a0bc9a96230d",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "table"
+}

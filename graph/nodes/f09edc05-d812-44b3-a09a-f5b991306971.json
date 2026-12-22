@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "Customers book and cancel their own appointments.",
+      "label": "Appointments"
+    },
+    "meta": {}
+  },
+  "id": "f09edc05-d812-44b3-a09a-f5b991306971",
+  "parentId": "951a2816-396b-47be-8cad-2bc90f66a316",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "feature"
+}

@@ -1,0 +1,90 @@
+{
+  "data": {
+    "data": {
+      "description": "Cancels a booking and frees its time.",
+      "http_operation": {
+        "method": "post",
+        "name": "Cancel booking",
+        "path": "/api/bookings/{id}/cancel"
+      },
+      "label": "POST /api/bookings/{id}/cancel"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "6425a26f-c66a-51b6-98d4-575ef2978d00",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "POST",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:626b372e77e190fe285405d2eee2a53f44352c128b776f19bdebc2d6164066ef",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "6425a26f-c66a-51b6-98d4-575ef2978d00",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "app/api/bookings/[id]/cancel/route.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          },
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "respond",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:626b372e77e190fe285405d2eee2a53f44352c128b776f19bdebc2d6164066ef",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "e9955aa6-5235-57fe-9844-cfaad5acb5f3",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/respond.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "025dcf9b-f2e6-443b-9411-fbbe78ae410d",
+  "parentId": "17ae6c75-8c0b-46d3-a629-a655fbf5c593",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "http_operation"
+}

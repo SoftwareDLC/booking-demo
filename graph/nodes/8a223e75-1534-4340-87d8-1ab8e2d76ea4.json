@@ -1,0 +1,20 @@
+{
+  "data": {
+    "data": {
+      "description": "The day's bookings are shown in order.",
+      "end": {
+        "outcome": "The stylist knows who is coming",
+        "success": true
+      },
+      "label": "Bookings listed"
+    },
+    "meta": {}
+  },
+  "id": "8a223e75-1534-4340-87d8-1ab8e2d76ea4",
+  "parentId": "321ce9e7-7532-4db7-b705-d09d249cf0e2",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "end"
+}

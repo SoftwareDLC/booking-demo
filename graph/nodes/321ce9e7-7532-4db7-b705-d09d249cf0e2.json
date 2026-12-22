@@ -1,0 +1,37 @@
+{
+  "data": {
+    "data": {
+      "acceptance_criteria": [
+        {
+          "id": "day_ac_1",
+          "statement": "A day's bookings are listed by time, each with the customer's name and the service",
+          "verification": "manual"
+        },
+        {
+          "id": "day_ac_2",
+          "statement": "Cancelled bookings are left out",
+          "verification": "unit_test"
+        },
+        {
+          "id": "day_ac_3",
+          "statement": "A day with no bookings says that nothing is booked",
+          "verification": "manual"
+        }
+      ],
+      "description": "As the stylist, I want to see a day's bookings in order, so that I know who is coming and for what.",
+      "label": "See the day's schedule",
+      "story": {
+        "narrative": "As the stylist, I want to see a day's bookings in order, so that I know who is coming and for what.",
+        "priority": "medium"
+      }
+    },
+    "meta": {}
+  },
+  "id": "321ce9e7-7532-4db7-b705-d09d249cf0e2",
+  "parentId": "a6f843ef-3dac-449a-aaef-03db0d35aea1",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "story"
+}

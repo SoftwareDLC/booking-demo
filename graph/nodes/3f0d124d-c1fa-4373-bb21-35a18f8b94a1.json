@@ -1,0 +1,15 @@
+{
+  "data": {
+    "data": {
+      "description": "Takes appointments and shows the day's schedule.",
+      "label": "Booking system"
+    },
+    "meta": {}
+  },
+  "id": "3f0d124d-c1fa-4373-bb21-35a18f8b94a1",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "system"
+}

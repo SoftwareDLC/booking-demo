@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The stylist sees who is coming in.",
+      "label": "Daily schedule"
+    },
+    "meta": {}
+  },
+  "id": "a6f843ef-3dac-449a-aaef-03db0d35aea1",
+  "parentId": "951a2816-396b-47be-8cad-2bc90f66a316",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "feature"
+}

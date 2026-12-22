@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Works out free start times, every 30 minutes from 9 am to 5 pm.",
+      "function": {
+        "name": "freeSlots",
+        "signatures": []
+      },
+      "label": "freeSlots"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "141afc5c-651c-5526-852f-b8737ddcb762",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "freeSlots",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:9a470f09aec2f2753252b858f35e3748e6b6a0ef7bd52f80faca8c6a00d9b4f5",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "141afc5c-651c-5526-852f-b8737ddcb762",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/slots.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "4f913a49-9c1e-4362-98f6-a67cf0275371",
+  "parentId": "32a766c8-07a2-4bbe-973b-b1dae84e6fbb",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

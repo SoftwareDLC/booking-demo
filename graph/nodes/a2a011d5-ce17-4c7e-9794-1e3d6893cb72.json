@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Marks a booking cancelled.",
+      "function": {
+        "name": "cancelBooking",
+        "signatures": []
+      },
+      "label": "cancelBooking"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "85c179fc-2d0f-5c5f-86cf-bcd9b1122f03",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "cancelBooking",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:053e0f14bba6e3fa86da03ecf6b26a9cc64f341924c4f8dbc0f55f39b446fcc9",
+            "observed_at": "2026-12-22T18:02:07Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "85c179fc-2d0f-5c5f-86cf-bcd9b1122f03",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/bookings.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "a2a011d5-ce17-4c7e-9794-1e3d6893cb72",
+  "parentId": "32a766c8-07a2-4bbe-973b-b1dae84e6fbb",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

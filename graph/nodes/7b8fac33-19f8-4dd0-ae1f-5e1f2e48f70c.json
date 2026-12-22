@@ -1,0 +1,32 @@
+{
+  "data": {
+    "data": {
+      "acceptance_criteria": [
+        {
+          "id": "cancel_ac_1",
+          "statement": "Cancelling a booking makes its time free again",
+          "verification": "unit_test"
+        },
+        {
+          "id": "cancel_ac_2",
+          "statement": "A cancelled booking says so and can no longer be cancelled from its page",
+          "verification": "manual"
+        }
+      ],
+      "description": "As a customer, I want to cancel my booking, so that someone else can have the time.",
+      "label": "Cancel a booking",
+      "story": {
+        "narrative": "As a customer, I want to cancel my booking, so that someone else can have the time.",
+        "priority": "medium"
+      }
+    },
+    "meta": {}
+  },
+  "id": "7b8fac33-19f8-4dd0-ae1f-5e1f2e48f70c",
+  "parentId": "f09edc05-d812-44b3-a09a-f5b991306971",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "story"
+}

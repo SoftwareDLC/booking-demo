@@ -1,0 +1,20 @@
+{
+  "data": {
+    "data": {
+      "description": "The customer sees the booking.",
+      "end": {
+        "outcome": "The time is held for the customer",
+        "success": true
+      },
+      "label": "Booked"
+    },
+    "meta": {}
+  },
+  "id": "dfd9d50f-e040-4461-a659-46872c04a634",
+  "parentId": "2078ae76-433e-4587-bccc-52b056b3e888",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "end"
+}
