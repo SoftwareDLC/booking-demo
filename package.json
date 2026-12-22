@@ -1,0 +1,32 @@
+{
+  "name": "booking-demo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "predev": "node db/migrate.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "vercel-build": "node db/migrate.ts && next build",
+    "start": "next start",
+    "test": "node --test",
+    "typecheck": "next typegen && tsc --noEmit",
+    "graph": "node graph/sync.ts load",
+    "graph:save": "node graph/sync.ts save"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "next": "16.5.3",
+    "postgres": "4.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9"
+  }
+}

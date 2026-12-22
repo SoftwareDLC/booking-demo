@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.vercel/
+.env*
+next-env.d.ts
+*.tsbuildinfo
+/sdlc/
+/.sdlc/
+/.sdlc.transition/
