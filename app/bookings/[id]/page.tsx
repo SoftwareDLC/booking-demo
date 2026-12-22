@@ -18,6 +18,12 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
         <dd>{booking.day}</dd>
         <dt>Time</dt>
         <dd>{clock(booking.start_minute)}, {booking.minutes} min</dd>
+        {booking.note && (
+          <>
+            <dt>Note</dt>
+            <dd>{booking.note}</dd>
+          </>
+        )}
       </dl>
       {!cancelled && <CancelButton id={booking.id} />}
     </>

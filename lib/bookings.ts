@@ -9,6 +9,7 @@ export type Booking = {
   day: string;
   start_minute: number;
   minutes: number;
+  note: string | null;
   status: 'booked' | 'cancelled';
 };
 
@@ -22,7 +23,7 @@ export class BookingError extends Error {
 }
 
 const BOOKING = `
-  select b.id, s.name as service, b.customer_name, b.day::text as day, b.start_minute, b.minutes, b.status
+  select b.id, s.name as service, b.customer_name, b.day::text as day, b.start_minute, b.minutes, b.note, b.status
   from bookings b join services s on s.id = b.service_id`;
 
 export const listServices = (db: Db) =>
@@ -50,6 +51,8 @@ export async function createBooking(db: Db, input: Record<string, unknown>) {
   const { service_id, day, start_minute } = input;
   const name = typeof input.customer_name === 'string' ? input.customer_name.trim() : '';
   if (!name || name.length > 80) throw new BookingError(400, 'Enter a name of up to 80 characters.');
+  const note = typeof input.note === 'string' ? input.note.trim() : '';
+  if (note.length > 200) throw new BookingError(400, 'Keep the note to 200 characters.');
   if (!isDay(day)) throw new BookingError(400, 'Choose a day.');
   if (day < new Date().toISOString().slice(0, 10)) throw new BookingError(400, 'Choose a day that has not passed.');
   const service = await getService(db, service_id);
@@ -58,9 +61,9 @@ export async function createBooking(db: Db, input: Record<string, unknown>) {
 
   try {
     const [row] = await db.query<{ id: string }>(
-      `insert into bookings (service_id, customer_name, day, start_minute, minutes)
-       values ($1, $2, $3::text::date, $4, $5) returning id`,
-      [service.id, name, day, start_minute, service.minutes]
+      `insert into bookings (service_id, customer_name, day, start_minute, minutes, note)
+       values ($1, $2, $3::text::date, $4, $5, $6) returning id`,
+      [service.id, name, day, start_minute, service.minutes, note || null]
     );
     return row.id;
   } catch (error) {

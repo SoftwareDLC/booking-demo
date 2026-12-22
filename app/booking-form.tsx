@@ -42,7 +42,9 @@ export function BookingForm({ services, firstDay }: { services: Service[]; first
       const response = await fetch('/api/bookings', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ service_id: service, day, start_minute: start, customer_name: form.get('name') }),
+        body: JSON.stringify({
+          service_id: service, day, start_minute: start, customer_name: form.get('name'), note: form.get('note'),
+        }),
       });
       const body = await response.json();
       if (response.ok) return router.push(`/bookings/${body.id}`);
@@ -88,6 +90,10 @@ export function BookingForm({ services, firstDay }: { services: Service[]; first
       <label className="field">
         Your name
         <input name="name" required maxLength={80} autoComplete="off" />
+      </label>
+      <label className="field">
+        Note (optional)
+        <textarea name="note" rows={2} maxLength={200} />
       </label>
       {error && <p role="alert" className="error">{error}</p>}
       <button disabled={saving || start === null}>{saving ? 'Booking…' : 'Book'}</button>

@@ -36,13 +36,14 @@ legend { padding: 0; margin-bottom: .5rem; }
 .choice input, .slot input { position: absolute; opacity: 0; }
 :is(.choice, .slot):has(:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 :is(.choice, .slot):has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
-input:not([type='radio']) { width: 100%; padding: .6rem .75rem; border: 1px solid var(--line); border-radius: .5rem; background: transparent; color: inherit; font: inherit; }
+input:not([type='radio']), textarea { width: 100%; padding: .6rem .75rem; border: 1px solid var(--line); border-radius: .5rem; background: transparent; color: inherit; font: inherit; }
 button { justify-self: start; padding: .65rem 1.25rem; border: 1px solid var(--accent); border-radius: .5rem; background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 600; cursor: pointer; }
 button.quiet { background: transparent; color: var(--accent); }
 button:disabled { opacity: .5; cursor: default; }
 .error { margin: 0; color: var(--error); }
 dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem; margin: 0 0 1.5rem; }
 dd { margin: 0; }
+dd, td { overflow-wrap: anywhere; }
 table { width: 100%; margin-top: 1.5rem; border-collapse: collapse; }
 th, td { padding: .6rem .5rem .6rem 0; border-bottom: 1px solid var(--line); text-align: left; }
 footer { margin-top: 3rem; font-size: .875rem; }

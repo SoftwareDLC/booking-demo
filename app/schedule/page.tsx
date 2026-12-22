@@ -21,7 +21,7 @@ export default async function SchedulePage({ searchParams }: { searchParams: Pro
       ) : (
         <table>
           <thead>
-            <tr><th>Time</th><th>Customer</th><th>Service</th></tr>
+            <tr><th>Time</th><th>Customer</th><th>Service</th><th>Note</th></tr>
           </thead>
           <tbody>
             {bookings.map((booking) => (
@@ -29,6 +29,7 @@ export default async function SchedulePage({ searchParams }: { searchParams: Pro
                 <td>{clock(booking.start_minute)}</td>
                 <td>{booking.customer_name}</td>
                 <td>{booking.service}</td>
+                <td>{booking.note}</td>
               </tr>
             ))}
           </tbody>
