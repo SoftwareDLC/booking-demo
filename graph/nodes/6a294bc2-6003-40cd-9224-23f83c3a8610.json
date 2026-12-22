@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "Books a time, or answers 409 when it was just taken.",
+      "description": "Books a time with an optional note, or answers 409 when it was just taken.",
       "http_operation": {
         "method": "post",
         "name": "Create booking",
@@ -25,8 +25,8 @@
               "id": "POST",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:0d44844ab7f7b3a317f11981ae07c706d14c3ac0831b0a497c720e94e9d3e8fa",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:c8b5789629a97ddc75b4e180415f68afcb90e2953350f65881f5d3973c9558da",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -41,7 +41,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           },
@@ -56,8 +56,8 @@
               "id": "respond",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:0d44844ab7f7b3a317f11981ae07c706d14c3ac0831b0a497c720e94e9d3e8fa",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:c8b5789629a97ddc75b4e180415f68afcb90e2953350f65881f5d3973c9558da",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -72,7 +72,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }

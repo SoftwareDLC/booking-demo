@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "One booking with its service's name.",
+      "description": "One booking with its service's name and its note.",
       "function": {
         "name": "getBooking",
         "signatures": []
@@ -24,8 +24,8 @@
               "id": "getBooking",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:1d3743d18cd98b86182a5658ea3e5fd5cce3d8efcb1308b1d0439499eadf0b59",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:d0c2e92a59225681a8da25633b5729bcb055d5efad9da0fbeb3bd711123f4ee6",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }

@@ -21,6 +21,11 @@
           "id": "book_ac_4",
           "statement": "After booking, the customer sees the service, the day and the time",
           "verification": "manual"
+        },
+        {
+          "id": "book_ac_5",
+          "statement": "A customer can add an optional note of up to 200 characters, and sees it on their booking; a longer note is refused with a reason",
+          "verification": "unit_test"
         }
       ],
       "description": "As a customer, I want to pick a service and a free time, so that I have an appointment without calling the salon.",

@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "A day's active bookings in order.",
+      "description": "A day's active bookings in order, with their notes.",
       "function": {
         "name": "listDay",
         "signatures": []
@@ -24,8 +24,8 @@
               "id": "listDay",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:0b24a7d10a07c36549a4ba78760712b2fe3e05174ee5201bb3960e8bda071c85",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:31f417348106fd3b6b13d3061d7817d02e82066def2c2728f9ecd1f93c26e1c5",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }

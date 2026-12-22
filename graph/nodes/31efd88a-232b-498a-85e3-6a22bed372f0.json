@@ -101,6 +101,18 @@
               },
               "id": "bookings_created_at",
               "resource": "column"
+            },
+            {
+              "column": {
+                "column": "note",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "bookings_note",
+              "resource": "column"
             }
           ],
           "keyword": "table",
@@ -126,8 +138,8 @@
                 "type": "repository_name"
               }
             ],
-            "claim_object_hash": "sha256:40ed08ae41e151e5daf180737d23b96279ae7541fb7d9525279b83ea9d6b87c7",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:4a2a1c32e223f88c3f26af58f45437cc461fd61267babad94176d42d2942e22d",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -142,7 +154,34 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
+            },
+            "source_class": "source_code"
+          },
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "claim_object_hash": "sha256:4a2a1c32e223f88c3f26af58f45437cc461fd61267babad94176d42d2942e22d",
+            "observed_at": "2026-12-22T18:02:33Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "f2da4f15-1d68-513f-8b60-52d247953b52",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/migrations/002_booking_note.sql",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }

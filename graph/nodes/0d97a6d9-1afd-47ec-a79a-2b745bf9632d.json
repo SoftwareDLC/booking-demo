@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "The customer picks a free time, enters a name and books.",
+      "description": "The customer picks a free time, enters a name and, if they like, a note, and books.",
       "label": "Choose a time and enter a name"
     },
     "meta": {}

@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "A day's bookings in order.",
+      "description": "A day's bookings in order, each with its note.",
       "label": "Schedule",
       "page": {
         "route_path": "/schedule",
@@ -24,8 +24,8 @@
               "id": "default",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:decddd55b892ecc44baab3df825f44c4be022421dd54bf2b1385fa985944bb67",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:bb0bc0f7cee7bbf357e3d1c03027774f18799fcda7f7cec4542169ee1ac15ed3",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }

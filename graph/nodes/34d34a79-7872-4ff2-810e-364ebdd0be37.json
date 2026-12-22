@@ -1,7 +1,7 @@
 {
   "data": {
     "data": {
-      "description": "One booking's service, day and time, with a button to cancel it.",
+      "description": "One booking's service, day, time and note, with a button to cancel it.",
       "label": "Booking",
       "page": {
         "route_path": "/bookings/[id]",
@@ -24,8 +24,8 @@
               "id": "default",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:41bcfc0cb6dc3b09455318bc456680ca57fcda0147576505d711ffabc66862b2",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:789bda6372a4ca90ce48e06d13d06f21bb2e6ddc39509d219300fed19868959d",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           },
@@ -55,8 +55,8 @@
               "id": "CancelButton",
               "type": "symbol"
             },
-            "claim_object_hash": "sha256:41bcfc0cb6dc3b09455318bc456680ca57fcda0147576505d711ffabc66862b2",
-            "observed_at": "2026-12-22T18:02:07Z",
+            "claim_object_hash": "sha256:789bda6372a4ca90ce48e06d13d06f21bb2e6ddc39509d219300fed19868959d",
+            "observed_at": "2026-12-22T18:02:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -71,7 +71,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "195131de923cc0a6135d5a8786c4d2373a2cb9cc"
+              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
             },
             "source_class": "source_code"
           }
