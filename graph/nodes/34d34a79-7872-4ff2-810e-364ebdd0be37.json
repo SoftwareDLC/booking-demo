@@ -25,7 +25,7 @@
               "type": "symbol"
             },
             "claim_object_hash": "sha256:789bda6372a4ca90ce48e06d13d06f21bb2e6ddc39509d219300fed19868959d",
-            "observed_at": "2026-12-22T18:02:33Z",
+            "observed_at": "2026-12-22T21:23:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
+              "value": "0aa72a86bc09168713f597927760b864201a81bd"
             },
             "source_class": "source_code"
           },
@@ -56,7 +56,7 @@
               "type": "symbol"
             },
             "claim_object_hash": "sha256:789bda6372a4ca90ce48e06d13d06f21bb2e6ddc39509d219300fed19868959d",
-            "observed_at": "2026-12-22T18:02:33Z",
+            "observed_at": "2026-12-22T21:23:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -71,7 +71,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
+              "value": "0aa72a86bc09168713f597927760b864201a81bd"
             },
             "source_class": "source_code"
           }

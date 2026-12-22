@@ -25,7 +25,7 @@
               "type": "symbol"
             },
             "claim_object_hash": "sha256:d0c2e92a59225681a8da25633b5729bcb055d5efad9da0fbeb3bd711123f4ee6",
-            "observed_at": "2026-12-22T18:02:33Z",
+            "observed_at": "2026-12-22T21:23:33Z",
             "profile_version": 1,
             "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
             "provider_key": "sdlc.source_code",
@@ -40,7 +40,7 @@
             "review_status": "accepted",
             "revision": {
               "kind": "commit",
-              "value": "9cfb8f05452aa43e1fadf3625ac54ce0af41ee34"
+              "value": "0aa72a86bc09168713f597927760b864201a81bd"
             },
             "source_class": "source_code"
           }
