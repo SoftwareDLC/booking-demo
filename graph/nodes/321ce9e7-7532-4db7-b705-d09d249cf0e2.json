@@ -16,6 +16,11 @@
           "id": "day_ac_3",
           "statement": "A day with no bookings says that nothing is booked",
           "verification": "manual"
+        },
+        {
+          "id": "day_ac_5",
+          "statement": "Only signed-in staff can see it",
+          "verification": "manual"
         }
       ],
       "description": "As the stylist, I want to see a day's bookings in order, so that I know who is coming and for what.",

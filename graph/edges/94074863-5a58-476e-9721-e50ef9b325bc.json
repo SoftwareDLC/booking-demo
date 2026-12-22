@@ -1,0 +1,12 @@
+{
+  "data": {
+    "data": {
+      "label": "writes_to",
+      "type": "writes_to"
+    }
+  },
+  "id": "94074863-5a58-476e-9721-e50ef9b325bc",
+  "source": "6654560a-a655-4475-ae07-071aca2181d0",
+  "target": "ae625c79-b3e0-47e4-a398-fe37249f7dc1",
+  "type": "standard"
+}

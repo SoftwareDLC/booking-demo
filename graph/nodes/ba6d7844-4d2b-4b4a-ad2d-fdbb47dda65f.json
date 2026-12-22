@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "An email and password form for staff, with a one-click demo account.",
+      "label": "Sign in",
+      "page": {
+        "route_path": "/sign-in",
+        "title": "Staff sign-in"
+      }
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "9d718eb5-5332-5c33-aca8-2769fa09e36f",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "default",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:6d004516b7a6df398c37fd06266e301213460608e77a917e5ae6f91827f15dac",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "9d718eb5-5332-5c33-aca8-2769fa09e36f",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "app/sign-in/page.tsx",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "ba6d7844-4d2b-4b4a-ad2d-fdbb47dda65f",
+  "parentId": "17ae6c75-8c0b-46d3-a629-a655fbf5c593",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "page"
+}

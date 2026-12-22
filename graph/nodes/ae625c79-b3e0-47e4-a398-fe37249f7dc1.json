@@ -1,0 +1,100 @@
+{
+  "data": {
+    "data": {
+      "description": "One current sign-in. Holds a hash of the cookie's token, so a copy of the table signs nobody in.",
+      "label": "staff_sessions",
+      "table": {
+        "definition": {
+          "create_definitions": [
+            {
+              "column": {
+                "column": "token_hash",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "text"
+              },
+              "id": "staff_sessions_token_hash",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "staff_id",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "uuid"
+              },
+              "id": "staff_sessions_staff_id",
+              "resource": "column"
+            },
+            {
+              "column": {
+                "column": "expires_at",
+                "table": null,
+                "type": "column_ref"
+              },
+              "definition": {
+                "dataType": "timestamptz"
+              },
+              "id": "staff_sessions_expires_at",
+              "resource": "column"
+            }
+          ],
+          "keyword": "table",
+          "table": [
+            {
+              "db": "",
+              "table": "staff_sessions"
+            }
+          ],
+          "type": "create"
+        }
+      }
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "1276d699-21d7-5b8b-b666-0ff5cd3272cd",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "claim_object_hash": "sha256:d572213e021658b9d41cc749deb7ca2f272f4158df26b7c315ef2d24ec1d7e28",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "1276d699-21d7-5b8b-b666-0ff5cd3272cd",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "db/migrations/002_staff.sql",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "ae625c79-b3e0-47e4-a398-fe37249f7dc1",
+  "parentId": "49b8d60b-9fa4-42c7-8df2-a0bc9a96230d",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "table"
+}

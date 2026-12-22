@@ -1,0 +1,53 @@
+{
+  "data": {
+    "data": {
+      "component": {
+        "module_path": "lib/staff.ts"
+      },
+      "description": "Checks passwords and keeps sign-ins, apart from the screens and routes.",
+      "label": "Staff sign-in rules"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "ec41eb01-8d75-5f59-ae6e-035b07a89917",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "claim_object_hash": "sha256:10e1defc560a53d5439a0c1b85e803dfe0da75966ebb31be3561e1eca00eca12",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "ec41eb01-8d75-5f59-ae6e-035b07a89917",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/staff.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "733d9ade-cf67-4166-8a4d-bb035efe41a2",
+  "parentId": "17ae6c75-8c0b-46d3-a629-a655fbf5c593",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "component"
+}

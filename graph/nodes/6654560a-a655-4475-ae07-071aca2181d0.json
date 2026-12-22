@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Checks an email and password, and returns a new token that lasts 12 hours.",
+      "function": {
+        "name": "signIn",
+        "signatures": []
+      },
+      "label": "signIn"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "a44f2984-c3bc-5057-8cb2-2211b20c8d12",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "signIn",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:099626978a64bf5183fb3850fa601427b00a717489388cd4c459e0488d3fad00",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "a44f2984-c3bc-5057-8cb2-2211b20c8d12",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/staff.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "6654560a-a655-4475-ae07-071aca2181d0",
+  "parentId": "733d9ade-cf67-4166-8a4d-bb035efe41a2",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

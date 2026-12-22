@@ -1,0 +1,59 @@
+{
+  "data": {
+    "data": {
+      "description": "Ends the sign-in and opens the sign-in page.",
+      "http_operation": {
+        "method": "post",
+        "name": "Sign out",
+        "path": "/api/sign-out"
+      },
+      "label": "POST /api/sign-out"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "df240998-86a0-5fa8-a620-c687216add20",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "POST",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:4547daa1047b52b35328f1dea6aabe779814a527b9788ba4ab4061bffa5e5ad7",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "df240998-86a0-5fa8-a620-c687216add20",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "app/api/sign-out/route.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "9e4ba4cd-dfea-4d43-95b0-0f2ff48ba969",
+  "parentId": "17ae6c75-8c0b-46d3-a629-a655fbf5c593",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "http_operation"
+}

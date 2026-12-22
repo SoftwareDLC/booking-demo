@@ -1,0 +1,59 @@
+{
+  "data": {
+    "data": {
+      "description": "Starts a sign-in and opens the schedule, or returns to the form with a reason.",
+      "http_operation": {
+        "method": "post",
+        "name": "Sign in",
+        "path": "/api/sign-in"
+      },
+      "label": "POST /api/sign-in"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "3a08dc9d-c75c-5de1-9a75-66d115fd7283",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "POST",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:f7faa644a70883baaf79435d30d57b94fb36413feb26120dff074ced567538a7",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "3a08dc9d-c75c-5de1-9a75-66d115fd7283",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "app/api/sign-in/route.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "eab92527-d8e8-4976-8e88-06601232060a",
+  "parentId": "17ae6c75-8c0b-46d3-a629-a655fbf5c593",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "http_operation"
+}
