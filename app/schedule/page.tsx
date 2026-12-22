@@ -1,8 +1,13 @@
+import { cookies } from 'next/headers';
+import { redirect } from 'next/navigation';
 import { db } from '../../db/client.ts';
 import { listDay } from '../../lib/bookings.ts';
 import { clock, isDay, tomorrow } from '../../lib/slots.ts';
+import { currentStaff, SESSION_COOKIE } from '../../lib/staff.ts';
 
 export default async function SchedulePage({ searchParams }: { searchParams: Promise<{ day?: string }> }) {
+  const staff = await currentStaff(await db(), (await cookies()).get(SESSION_COOKIE)?.value);
+  if (!staff) redirect('/sign-in');
   const asked = (await searchParams).day;
   const day = isDay(asked) ? asked : tomorrow();
   const bookings = await listDay(await db(), day);
@@ -34,6 +39,10 @@ export default async function SchedulePage({ searchParams }: { searchParams: Pro
           </tbody>
         </table>
       )}
+      <form method="post" action="/api/sign-out" className="signed-in">
+        <span className="muted">Signed in as {staff.name}</span>
+        <button className="quiet">Sign out</button>
+      </form>
     </>
   );
 }
