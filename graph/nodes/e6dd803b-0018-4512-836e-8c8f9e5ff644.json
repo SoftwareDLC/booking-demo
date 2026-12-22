@@ -1,0 +1,58 @@
+{
+  "data": {
+    "data": {
+      "description": "Deletes a sign-in.",
+      "function": {
+        "name": "signOut",
+        "signatures": []
+      },
+      "label": "signOut"
+    },
+    "meta": {
+      "evidence": {
+        "contract_version": "evidence-reference-v1",
+        "primary_reference_id": "05c6f54b-0d06-5d7d-9dde-318e955b5126",
+        "references": [
+          {
+            "ancestors": [
+              {
+                "id": "SoftwareDLC/booking-demo",
+                "type": "repository_name"
+              }
+            ],
+            "anchor": {
+              "id": "signOut",
+              "type": "symbol"
+            },
+            "claim_object_hash": "sha256:2e3908dc56c36d92deaeca5348c980573462e5657095925dda671afbcb9770b0",
+            "observed_at": "2026-12-22T20:03:50Z",
+            "profile_version": 1,
+            "provider_instance_id": "repository_name:SoftwareDLC/booking-demo",
+            "provider_key": "sdlc.source_code",
+            "reference_id": "05c6f54b-0d06-5d7d-9dde-318e955b5126",
+            "relations": [
+              "defines"
+            ],
+            "resource": {
+              "id": "lib/staff.ts",
+              "type": "file"
+            },
+            "review_status": "accepted",
+            "revision": {
+              "kind": "commit",
+              "value": "e9372e8d1ea624386f9a3e280bc1ca02a9285ca5"
+            },
+            "source_class": "source_code"
+          }
+        ]
+      }
+    }
+  },
+  "id": "e6dd803b-0018-4512-836e-8c8f9e5ff644",
+  "parentId": "733d9ade-cf67-4166-8a4d-bb035efe41a2",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "function"
+}

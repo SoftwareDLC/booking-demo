@@ -1,0 +1,16 @@
+{
+  "data": {
+    "data": {
+      "description": "The visitor is sent to the sign-in page.",
+      "label": "Open the schedule signed out"
+    },
+    "meta": {}
+  },
+  "id": "bbef1008-46b4-476d-a818-2aca70829630",
+  "parentId": "a66f6b70-18fa-4ff9-90d2-31e06c110260",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "start"
+}

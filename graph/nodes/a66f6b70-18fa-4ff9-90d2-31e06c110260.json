@@ -1,0 +1,47 @@
+{
+  "data": {
+    "data": {
+      "acceptance_criteria": [
+        {
+          "id": "signin_ac_1",
+          "statement": "Without a current sign-in, the schedule sends the visitor to the sign-in page and shows no bookings",
+          "verification": "manual"
+        },
+        {
+          "id": "signin_ac_2",
+          "statement": "The right email and password sign the stylist in for 12 hours; anything else is refused without saying which part was wrong",
+          "verification": "unit_test"
+        },
+        {
+          "id": "signin_ac_3",
+          "statement": "Signing out ends that sign-in at once",
+          "verification": "unit_test"
+        },
+        {
+          "id": "signin_ac_4",
+          "statement": "One click signs in to a demo account, which has a public password and no other special treatment",
+          "verification": "manual"
+        },
+        {
+          "id": "signin_ac_5",
+          "statement": "Customers book and cancel without signing in",
+          "verification": "manual"
+        }
+      ],
+      "description": "As the stylist, I want the schedule behind a sign-in, so that customers' names are not open to anyone with the link.",
+      "label": "Sign in to see the schedule",
+      "story": {
+        "narrative": "As the stylist, I want the schedule behind a sign-in, so that customers' names are not open to anyone with the link.",
+        "priority": "high"
+      }
+    },
+    "meta": {}
+  },
+  "id": "a66f6b70-18fa-4ff9-90d2-31e06c110260",
+  "parentId": "a6f843ef-3dac-449a-aaef-03db0d35aea1",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "story"
+}

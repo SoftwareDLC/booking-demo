@@ -1,0 +1,19 @@
+{
+  "data": {
+    "data": {
+      "decision": {
+        "question": "Do they match a staff account?"
+      },
+      "description": "The password is checked against its stored hash.",
+      "label": "Do they match a staff account?"
+    },
+    "meta": {}
+  },
+  "id": "bf500385-8a15-41c4-94fb-74c5eba7b7fd",
+  "parentId": "a66f6b70-18fa-4ff9-90d2-31e06c110260",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "type": "decision"
+}

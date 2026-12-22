@@ -5,7 +5,7 @@ works: the product, its design and its code are described in one graph, and peop
 plan changes there before writing code.
 
 Slotfern is a made-up booking company, and the app is the booking page of one of its customers,
-Corner Salon. It has three screens and two tables, so you can read all of it in a few minutes.
+Corner Salon. It has four screens and four tables, so you can read all of it in a few minutes.
 
 ## Run the app
 
@@ -18,6 +18,9 @@ npm run dev
 
 Open http://localhost:3000. Data is kept in an embedded Postgres in `.data/`; delete that folder
 to start over. To use your own Postgres instead, set `DATABASE_URL`.
+
+The schedule is for staff. Choose **Sign in as demo staff**, or use `demo@cornersalon.example` with
+the password `demo-staff`.
 
 ## Look at the graph
 
@@ -46,7 +49,8 @@ note to a booking?" [AGENTS.md](AGENTS.md) tells it how to use the graph.
 |---|---|
 | `app/` | The screens and API routes |
 | `lib/bookings.ts` | The booking rules |
-| `db/migrations/` | The two tables, including the rule that stops double booking |
+| `lib/staff.ts` | Staff sign-in: password checks and sessions |
+| `db/migrations/` | The tables, including the rule that stops double booking |
 | `graph/` | The tracked copy of the graph, one file per node and relationship |
 
 `npm test` runs the tests on an in-memory Postgres.
@@ -56,7 +60,7 @@ note to a booking?" [AGENTS.md](AGENTS.md) tells it how to use the graph.
 Import the repository into Vercel and add a Neon database from its Marketplace, which sets
 `DATABASE_URL`. Each deployment applies new migrations before it builds.
 
-The app has no sign-in: anyone with the link can see the schedule. Use made-up data only.
+The demo account's password is public, so anyone can see the schedule. Use made-up data only.
 
 ## License
 
